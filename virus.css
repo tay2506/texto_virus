@@ -1,0 +1,35 @@
+*{
+    margin: 20px;
+    font-size: 22px;
+    text-align: justify;
+}
+mark{
+    background-color: pink;
+}
+.p1{
+    color: deeppink;
+}
+.p2{
+    color: purple;
+}
+.p3{
+    color: blue;
+}
+figure{
+    text-align: center;
+}
+h1{
+    text-align: center;
+}
+figcaption{
+    text-align: center;
+}
+.t1{
+    background-color: aqua;
+}
+.t2{
+    background-color: chartreuse;
+}
+.t3{
+    background-color: aquamarine;
+}
